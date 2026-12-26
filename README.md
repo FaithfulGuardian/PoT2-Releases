@@ -6,7 +6,6 @@ Path of Tracking 2 (PoT2) is an independent Windows application for monitoring p
 
 PoT2 is a community project by **FaithfulGuardian**. It is not an official Path of Exile II product and is not affiliated with the game developers. The application does not require you to sign in to your game account or provide your game password.
 
-- **Download:** [Latest published release — v0.526](https://github.com/FaithfulGuardian/PoT2-Releases/releases/tag/v0.526)
 - **All releases:** [PoT2 Releases](https://github.com/FaithfulGuardian/PoT2-Releases/releases)
 - **Contact:** [pathoftracking@gmail.com](mailto:pathoftracking@gmail.com)
 - **Optional support:** [FaithfulGuardian on Boosty](https://boosty.to/faithful_guardian)
